@@ -10,7 +10,7 @@ main{
   display: flex;
   flex-direction: column;
   background: rgb(255,198,0);
-  width: 400px;
+  width: 600px;
   height: 600px;
   align-items: center;
   justify-content: space-evenly;
@@ -54,24 +54,26 @@ main{
 button{
   width: 300px;
   height: 40px;
-  font: bold 1.2 rem serif;
+  font: bold 1.5rem serif;
   background: #000;
   color: rgb(255,198,0);
   outline: none;
   border-radius: 5px;
-  cursor: pointers;
+  cursor: pointer;
 }
 
 .result{
   display: flex;
   margin-top: 20px;
   align-items: center;
-  width: 300px;
+  width: 450px;
   height: 150px;
   border-radius: 5px;
+  padding: 10px;
   font: italic 1.5rem serif;
   box-shadow: 0px 0px 10px black;
   background-color: #000;
   box-sizing: border-box;
   user-select: none;
+  color: #fff;
 }
