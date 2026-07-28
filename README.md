@@ -1,7 +1,7 @@
 # Calculadora - IMC
 
 Uma calculadora simples de Índice de Massa Corporal (IMC), feita com HTML, CSS e JavaScript puro.
-![Texto alternativo](./previeew.jpeg)
+!(./previeew.jpeg)
 
 ## 📋 Sobre o projeto
 
